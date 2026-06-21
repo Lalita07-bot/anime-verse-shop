@@ -1,26 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Contact</title>
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AnimeVerse</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
-<header class="navbar">
-<h2 class="logo">🎌 AnimeShop</h2>
-</header>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anime<span>Verse</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-<section class="info-page">
-<h1>Contact Us</h1>
+    <!-- Main Contact Container -->
+    <section class="contact-page-container">
+        <div class="contact-card">
+            
+            <!-- Left Side: Interactive Contact Form -->
+            <div class="contact-form-side">
+                <h2>Get In Touch</h2>
+                <p>Have questions about your order or upcoming figure drops? Drop us a message!</p>
+                
+                <form action="#" class="interactive-form">
+                    <div class="input-group">
+                        <input type="text" required placeholder=" ">
+                        <label>Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" required placeholder=" ">
+                        <label>Email Address</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea required rows="4" placeholder=" "></textarea>
+                        <label>Your Message</label>
+                    </div>
+                    <button type="submit" class="send-btn">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
 
-<form>
-<input type="text" placeholder="Name" required>
-<input type="email" placeholder="Email" required>
-<textarea placeholder="Message"></textarea>
-<button type="submit">Send</button>
-</form>
+            <!-- Right Side: Eye-Catching Visual Banner Image -->
+            <div class="contact-image-side">
+                <div class="image-overlay">
+                    <div class="overlay-text">
+                        <h3>Join The Guild</h3>
+                        <p>Our support squad answers all transmissions within 24 hours, active Monday through Friday.</p>
+                        <div class="contact-mini-details">
+                            <span><i class="fas fa-envelope"></i> support@animeverse.com</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Akihabara, Tokyo, Japan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-</section>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 AnimeVerse. Built for Otakus everywhere.</p>
+    </footer>
 
 </body>
 </html>
