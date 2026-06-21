@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse | Shop Catalog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/demon_slayer_logo.png" alt="Logo" width="45" class="me-2 rounded">
+                <span class="fw-bold text-warning">AnimeVerse</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill me-1"></i> Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="products.html"><i class="bi bi-bag-heart-fill me-1"></i> Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle-fill me-1"></i> About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope-fill me-1"></i> Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <div class="text-white position-relative cursor-pointer" data-bs-toggle="modal" data-bs-target="#cartModal">
+                            <i class="bi bi-cart4 fs-4 text-warning"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-dark text-uppercase tracking-wide">The Vault Inventory</h2>
+                <div class="heading-line mx-auto"></div>
+                <p class="text-muted mt-2">Select your items to add them directly to your tracking checkout layout order.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden position-relative">
+                            <img src="images/akaza.jpg" class="card-img-top product-img" alt="Akaza Figure">
+                            <span class="badge bg-danger position-absolute top-0 start-0 m-3 fs-6">Upper Moon</span>
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Akaza Upper Moon Figure</h6>
+                                <p class="text-muted small mb-2">Demon Slayer Premium Figurine</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$64.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/anyabag.jpg" class="card-img-top product-img" alt="Anya Bag">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Anya Forger Chibi Backpack</h6>
+                                <p class="text-muted small mb-2">Spy × Family Utility Gear</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$34.50</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/bottle.jpg" class="card-img-top product-img" alt="Anime Bottle">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Anime Insulated Hydro Flask</h6>
+                                <p class="text-muted small mb-2">Stainless Steel Travel Flask</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$19.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/case.jpg" class="card-img-top product-img" alt="Phone Case">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Manga Panels Armor Phone Case</h6>
+                                <p class="text-muted small mb-2">Impact Resistant Heavy Protection</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$14.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/devilfruit.jpg" class="card-img-top product-img" alt="Devil Fruit">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Flame Flame no Mi Replica</h6>
+                                <p class="text-muted small mb-2">One Piece Authentic Prop Model</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$49.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/earring.jpg" class="card-img-top product-img" alt="Earrings">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Tanjiro Hanafuda Earring Set</h6>
+                                <p class="text-muted small mb-2">Hypoallergenic Metallic Alloy Jewelry</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$12.50</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/kunai.jpg" class="card-img-top product-img" alt="Kunai">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Flying Thunder God Kunai</h6>
+                                <p class="text-muted small mb-2">Naruto Metal Weapon Prop</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$22.00</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/luffy.jpg" class="card-img-top product-img" alt="Luffy">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Monkey D. Luffy Gear Figurine</h6>
+                                <p class="text-muted small mb-2">One Piece High Detail Collection</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$55.00</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/nezukohoodie.jpg" class="card-img-top product-img" alt="Nezuko Hoodie">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Nezuko Haori Stitch Hoodie</h6>
+                                <p class="text-muted small mb-2">Heavy Cotton Graphic Pullover Blend</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$59.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/shoes.jpg" class="card-img-top product-img" alt="Anime Shoes">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Akatsuki Cloud High Sneakers</h6>
+                                <p class="text-muted small mb-2">Custom Vulcanized Canvas Shoes</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$79.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/tanjiro.jpg" class="card-img-top product-img" alt="Tanjiro">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Tanjiro Kamado Slayer Statue</h6>
+                                <p class="text-muted small mb-2">Demon Slayer Dynamic Battle Model</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$48.00</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/tshirt.jpg" class="card-img-top product-img" alt="T-Shirt">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Manga Character Vintage Tee</h6>
+                                <p class="text-muted small mb-2">Oversized Wash Cotton Street Apparel</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$24.99</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/wallet.jpg" class="card-img-top product-img" alt="Wallet">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Engraved Insignia Leather Wallet</h6>
+                                <p class="text-muted small mb-2">Slim Dual Folding Storage Wallet</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$18.50</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card h-100 product-card border-0 shadow-sm">
+                        <div class="overflow-hidden">
+                            <img src="images/zoro.jpg" class="card-img-top product-img" alt="Zoro">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <h6 class="fw-bold text-dark mb-1 product-title">Roronoa Zoro 3-Sword Figure</h6>
+                                <p class="text-muted small mb-2">One Piece High Grade Collectible</p>
+                            </div>
+                            <div>
+                                <h5 class="text-warning fw-bold mb-3 product-price">$62.00</h5>
+                                <button class="btn btn-dark w-100 add-to-cart-btn"><i class="bi bi-cart-plus me-2"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title fw-bold" id="cartModalLabel"><i class="bi bi-cart4 text-warning me-2"></i>Your Deployment Cart</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-group mb-3" id="cart-items-list">
+                        <li class="list-group-item text-center text-muted">Your cart is currently empty.</li>
+                    </ul>
+                    <div class="d-flex justify-content-between align-items-center border-top pt-3">
+                        <h5 class="fw-bold">Estimated Total:</h5>
+                        <h4 class="text-warning fw-bold" id="cart-total-price">$0.00</h4>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Continue Shopping</button>
+                    <button type="button" class="btn btn-warning btn-sm fw-bold text-uppercase" onclick="alert('System Redirect: Proceeding onto payment gateways!')">Secure Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-5 pb-4 border-top border-warning border-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-warning fw-bold text-uppercase mb-3">AnimeVerse Shop</h5>
+                    <p class="text-muted small text-justify">
+                        The ultimate hub for collectors globally. Sourcing first-grade apparel, hyper-detailed replica display units, and official franchise goods securely since 2026.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="text-white fw-bold text-uppercase mb-3">Navigation</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="products.html" class="text-muted text-decoration-none">Products Shop</a></li>
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Story</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact Station</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white fw-bold text-uppercase mb-3">Customer Support</h6>
+                    <ul class="list-unstyled footer-links small">
+                        <li class="text-muted"><i class="bi bi-truck me-2"></i>Track Order Cargo</li>
+                        <li class="text-muted"><i class="bi bi-arrow-counterclockwise me-2"></i>Returns Protocol</li>
+                        <li class="text-muted"><i class="bi bi-shield-lock me-2"></i>Secure Vault Gateway</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="text-white fw-bold text-uppercase mb-3">Join the Guild</h6>
+                    <p class="text-muted small">Stay up to date with drop alerts and exclusive discount codes.</p>
+                    <div class="d-flex gap-3 fs-4 mt-3">
+                        <a href="https://facebook.com" class="text-warning transition-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="https://instagram.com" class="text-warning transition-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="https://twitter.com" class="text-warning transition-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://discord.com" class="text-warning transition-icon"><i class="bi bi-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="row text-center text-md-start small text-muted">
+                <div class="col-md-6"><p class="mb-0">&copy; 2026 AnimeVerse Shop. All Rights Reserved.</p></div>
+                <div class="col-md-6 text-md-end text-uppercase tracking-wider">Made for Otakus worldwide <i class="bi bi-heart-fill text-danger ms-1"></i></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
