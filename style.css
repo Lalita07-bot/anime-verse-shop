@@ -1,11 +1,14 @@
 :root {
     --accent-yellow: #ffc107;
-    --dark-matte: #212529;
+    --accent-red: #ff4b4b;
+    --dark-bg: #121214;
+    --card-bg: #1a1a1e;
+    --input-bg: #26262b;
+    --text-muted: #b3b3b3;
 }
 
-.text-justify {
-    text-align: justify;
-}
+.text-justify { text-align: justify; }
+.cursor-pointer { cursor: pointer; }
 
 /* Hero Landing setup */
 .hero-section {
@@ -45,12 +48,8 @@
 }
 
 /* Dynamic Footer Adjustments */
-.footer-links li {
-    margin-bottom: 8px;
-}
-.footer-links a {
-    transition: color 0.2s ease;
-}
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { transition: color 0.2s ease; }
 .footer-links a:hover {
     color: var(--accent-yellow) !important;
     text-shadow: 0 0 5px rgba(255,193,7,0.3);
@@ -71,210 +70,6 @@
     opacity: 0.65;
 }
 
-.cursor-pointer {
-    cursor: pointer;
-}
-
-/* ================= CONTACT PAGE STYLING ================= */
-.contact-page-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 85vh;
-    padding: 40px 20px;
-    background: #121214;
-}
-
-.contact-card {
-    display: flex;
-    width: 100%;
-    max-width: 1000px;
-    background: #1a1a1e;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
-    border: 1px solid rgba(255, 75, 75, 0.1);
-}
-
-/* Left Side Form CSS */
-.contact-form-side {
-    flex: 1;
-    padding: 50px;
-}
-
-.contact-form-side h2 {
-    color: #fff;
-    font-size: 2.2rem;
-    margin-bottom: 10px;
-}
-
-.contact-form-side h2::after {
-    content: '';
-    display: block;
-    width: 50px;
-    height: 4px;
-    background: #ff4b4b;
-    margin-top: 8px;
-    border-radius: 2px;
-}
-
-.contact-form-side p {
-    color: #b3b3b3;
-    font-size: 0.95rem;
-    margin-bottom: 30px;
-    line-height: 1.5;
-}
-
-/* Floating Label Inputs */
-.input-group {
-    position: relative;
-    margin-bottom: 25px;
-}
-
-.input-group input, 
-.input-group textarea {
-    width: 100%;
-    padding: 12px;
-    background: #26262b;
-    border: 2px solid transparent;
-    border-radius: 8px;
-    color: #fff;
-    font-size: 1rem;
-    outline: none;
-    transition: all 0.3s ease;
-}
-
-.input-group textarea {
-    resize: none;
-}
-
-.input-group label {
-    position: absolute;
-    left: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #85858b;
-    pointer-events: none;
-    transition: all 0.3s ease;
-}
-
-.input-group textarea ~ label {
-    top: 20px;
-}
-
-/* Floating Effect Logic */
-.input-group input:focus ~ label,
-.input-group input:not(:placeholder-shown) ~ label,
-.input-group textarea:focus ~ label,
-.input-group textarea:not(:placeholder-shown) ~ label {
-    top: -10px;
-    left: 8px;
-    font-size: 0.8rem;
-    color: #ff4b4b;
-    background: #1a1a1e;
-    padding: 0 6px;
-}
-
-.input-group input:focus, 
-.input-group textarea:focus {
-    border-color: #ff4b4b;
-    background: #1c1c21;
-}
-
-/* Action Button */
-.send-btn {
-    width: 100%;
-    padding: 14px;
-    background: #ff4b4b;
-    border: none;
-    border-radius: 8px;
-    color: #fff;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    transition: all 0.3s ease;
-}
-
-.send-btn:hover {
-    background: #ff3333;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(255, 75, 75, 0.4);
-}
-
-/* Right Side Image Banner CSS */
-.contact-image-side {
-    flex: 1;
-    background: url('images/bg.jpg') center/cover no-repeat;
-    position: relative;
-    display: flex;
-    align-items: flex-end;
-}
-
-.image-overlay {
-    background: linear-gradient(to top, rgba(18, 18, 20, 0.95) 40%, rgba(18, 18, 20, 0.4));
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: flex-end;
-    padding: 40px;
-}
-
-.overlay-text h3 {
-    color: #fff;
-    font-size: 1.8rem;
-    margin-bottom: 10px;
-}
-
-.overlay-text p {
-    color: #d1d1d6;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    margin-bottom: 25px;
-}
-
-.contact-mini-details {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.contact-mini-details span {
-    color: #ff4b4b;
-    font-size: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: 500;
-}
-
-.contact-mini-details span i {
-    color: #fff;
-    background: rgba(255, 75, 75, 0.2);
-    padding: 8px;
-    border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-/* Responsive Scaling for Tablets/Phones */
-@media (max-width: 768px) {
-    .contact-card {
-        flex-direction: column;
-    }
-    .contact-image-side {
-        display: none; /* Hides image side on mobile devices for ease of readability */
-    }
-    .contact-form-side {
-        padding: 30px 20px;
-    }
-}
 /* ================= CONTACT PAGE STYLING ================= */
 .contact-page-container {
     display: flex;
@@ -282,21 +77,20 @@
     align-items: center;
     min-height: 80vh;
     padding: 60px 20px;
-    background-color: #121214;
+    background-color: var(--dark-bg);
 }
 
 .contact-card {
     display: flex;
     width: 100%;
     max-width: 1000px;
-    background: #1a1a1e;
+    background: var(--card-bg);
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
     border: 1px solid rgba(255, 75, 75, 0.1);
 }
 
-/* Left Side Form Styling */
 .contact-form-side {
     flex: 1;
     padding: 50px;
@@ -313,13 +107,13 @@
     display: block;
     width: 50px;
     height: 4px;
-    background: #ff4b4b;
+    background: var(--accent-red);
     margin-top: 8px;
     border-radius: 2px;
 }
 
 .contact-form-side p {
-    color: #b3b3b3;
+    color: var(--text-muted);
     font-size: 0.95rem;
     margin-bottom: 30px;
     line-height: 1.5;
@@ -335,7 +129,7 @@
 .input-group textarea {
     width: 100%;
     padding: 14px;
-    background: #26262b;
+    background: var(--input-bg);
     border: 2px solid transparent;
     border-radius: 8px;
     color: #fff;
@@ -344,9 +138,7 @@
     transition: all 0.3s ease;
 }
 
-.input-group textarea {
-    resize: none;
-}
+.input-group textarea { resize: none; }
 
 .input-group label {
     position: absolute;
@@ -358,11 +150,9 @@
     transition: all 0.3s ease;
 }
 
-.input-group textarea ~ label {
-    top: 24px;
-}
+.input-group textarea ~ label { top: 24px; }
 
-/* Floating Focus States */
+/* Floating Focus Logic */
 .input-group input:focus ~ label,
 .input-group input:not(:placeholder-shown) ~ label,
 .input-group textarea:focus ~ label,
@@ -370,14 +160,14 @@
     top: -10px;
     left: 8px;
     font-size: 0.8rem;
-    color: #ff4b4b;
-    background: #1a1a1e;
+    color: var(--accent-red);
+    background: var(--card-bg);
     padding: 0 6px;
 }
 
 .input-group input:focus, 
 .input-group textarea:focus {
-    border-color: #ff4b4b;
+    border-color: var(--accent-red);
     background: #1c1c21;
 }
 
@@ -385,7 +175,7 @@
 .send-btn {
     width: 100%;
     padding: 14px;
-    background: #ff4b4b;
+    background: var(--accent-red);
     border: none;
     border-radius: 8px;
     color: #fff;
@@ -443,7 +233,7 @@
 }
 
 .contact-mini-details span {
-    color: #ff4b4b;
+    color: var(--accent-red);
     font-size: 0.9rem;
     display: flex;
     align-items: center;
@@ -463,15 +253,9 @@
     justify-content: center;
 }
 
-/* Responsive Breakpoint for Mobile Layouts */
+/* Responsive Scaling Layouts */
 @media (max-width: 768px) {
-    .contact-card {
-        flex-direction: column;
-    }
-    .contact-image-side {
-        display: none; /* Hide background image block smoothly on small devices */
-    }
-    .contact-form-side {
-        padding: 40px 20px;
-    }
+    .contact-card { flex-direction: column; }
+    .contact-image-side { display: none; }
+    .contact-form-side { padding: 40px 20px; }
 }
